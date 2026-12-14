@@ -8,13 +8,16 @@ This GitHub repo hosts documentation, changelogs and checksums only. ROM and fas
 
 ## Downloads
 
-SourceForge files: [sourceforge.net/projects/lunaris-larry/files](https://sourceforge.net/projects/lunaris-larry/files/)
+SourceForge folder: [Lunaris 3.14](https://sourceforge.net/projects/lunaris-larry/files/Lunaris%203.14/)
 
-| File | Purpose |
-|---|---|
-| `Lunaris-AOSP-larry-Unofficial-3.14-GMS-signed.zip` | ROM zip. Sideload from recovery. |
-| `boot.img`, `vendor_boot.img`, `dtbo.img`, `vbmeta.img` | Fastboot images for first-time install only. |
-| `SHA256SUMS.txt` | SHA-256 checksums for the files above. |
+| File | Download | Purpose |
+|---|---|---|
+| `Lunaris-AOSP-larry-Unofficial-3.14-GMS-signed.zip` | [Download](https://sourceforge.net/projects/lunaris-larry/files/Lunaris%203.14/Lunaris-AOSP-larry-Unofficial-3.14-GMS-signed.zip/download) | ROM zip. Sideload from recovery. |
+| `boot.img` | [Download](https://sourceforge.net/projects/lunaris-larry/files/Lunaris%203.14/boot.img/download) | Fastboot image (first-time install only). |
+| `vendor_boot.img` | [Download](https://sourceforge.net/projects/lunaris-larry/files/Lunaris%203.14/vendor_boot.img/download) | Fastboot image (first-time install only). |
+| `dtbo.img` | [Download](https://sourceforge.net/projects/lunaris-larry/files/Lunaris%203.14/dtbo.img/download) | Fastboot image (first-time install only). |
+| `vbmeta.img` | [Download](https://sourceforge.net/projects/lunaris-larry/files/Lunaris%203.14/vbmeta.img/download) | Fastboot image (first-time install only). |
+| `SHA256SUMS.txt` | [Download](https://github.com/PaswanRaunak/lunaris-larry-releases/releases/download/3.14/SHA256SUMS.txt) | SHA-256 checksums for the files above. |
 
 Checksums and the full changelog are also attached to the [GitHub release](../../releases/tag/3.14).
 
