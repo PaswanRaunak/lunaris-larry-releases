@@ -4,33 +4,27 @@ Unofficial Lunaris AOSP builds for larry (SM6375, Snapdragon 695), maintained by
 
 Current release: **v6** — Lunaris 3.14 (December 2026 cycle), Android 17 QPR2, security patch 2026-12-01, GMS variant, signed with release keys.
 
-Downloads: [Releases](../../releases)
+This GitHub repo hosts documentation, changelogs and checksums only. All downloads are on SourceForge: [sourceforge.net/projects/lunaris-larry](https://sourceforge.net/projects/lunaris-larry)
 
-## Downloads and verification
+## Downloads
 
-Every file has a SHA-256 checksum in `SHA256SUMS-v6.txt` in the release. Verify before flashing.
+Release page on SourceForge: [files/v6](https://sourceforge.net/projects/lunaris-larry/files/v6/)
 
-Windows (PowerShell):
+| File | Purpose |
+|---|---|
+| `Lunaris-AOSP-larry-Unofficial-3.14-GMS-signed-v6.zip` | The ROM. Sideload from recovery. Single file, 2.6 GB. |
+| `boot.img`, `vendor_boot.img`, `dtbo.img`, `vbmeta.img` | Fastboot images, needed for first-time install only. |
+| `SHA256SUMS-v6.txt` | SHA-256 checksums for everything above. |
+| `VERIFY-v6.txt`, `CHANGELOG-v6.txt` | Pre-release verification results and full changelog. |
 
-```
-Get-FileHash <file> -Algorithm SHA256
-```
+The checksums, changelog and verify file are also attached to the [GitHub release notes](../../releases/tag/v6).
 
-Linux / macOS:
+## Verify before flashing
 
-```
-sha256sum -c SHA256SUMS-v6.txt
-```
+Windows (PowerShell): `Get-FileHash <file> -Algorithm SHA256`
+Linux / macOS: `sha256sum -c SHA256SUMS-v6.txt`
 
-The ROM zip is split into `.001` and `.002` parts because GitHub caps single files at 2 GB. Rejoin before flashing:
-
-Windows (cmd): `copy /b Lunaris-AOSP-larry-Unofficial-3.14-GMS-signed-v6.zip.001+Lunaris-AOSP-larry-Unofficial-3.14-GMS-signed-v6.zip.002 Lunaris-AOSP-larry-Unofficial-3.14-GMS-signed-v6.zip`
-
-Linux / macOS: `cat Lunaris-AOSP-larry-Unofficial-3.14-GMS-signed-v6.zip.001 Lunaris-AOSP-larry-Unofficial-3.14-GMS-signed-v6.zip.002 > Lunaris-AOSP-larry-Unofficial-3.14-GMS-signed-v6.zip`
-
-Rejoined SHA-256: `5c1068d9f91ba087b68f7fd69dfd174a699e7e4e20f3e73fa9508c737fdd502e`
-
-The full fastboot image set zip (`Lunaris-larry-signed-img-v6.zip`, 3.1 GB) is not on GitHub for the same size reason. The four images needed for first-time install (boot, vendor_boot, dtbo, vbmeta) are attached directly to the release and are extracted from that same signed set.
+ROM zip SHA-256: `5c1068d9f91ba087b68f7fd69dfd174a699e7e4e20f3e73fa9508c737fdd502e`
 
 ## First-time install (wipes data)
 
@@ -38,7 +32,7 @@ Requires an unlocked bootloader. Unlocking wipes the phone.
 
 1. Settings > About > tap Build number 7x, enable OEM unlocking. Reboot to bootloader.
 2. `fastboot flashing unlock` and confirm on the device (wipes data).
-3. Flash the images from the release:
+3. Flash the images:
 
 ```
 fastboot flash boot boot.img
@@ -68,7 +62,7 @@ Same signing keys, so it installs as a local update. Boot to recovery > Apply up
 - Real About-page card values (marketname, SoC) and easter egg disabled
 - GameBar included
 
-Full changelog: `CHANGELOG-v6.md` in the release.
+Full changelog in the release notes and on SourceForge.
 
 ## Source
 
