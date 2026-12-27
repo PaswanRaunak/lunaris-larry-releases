@@ -10,6 +10,8 @@ This GitHub repo hosts documentation, changelogs and checksums only. ROM and fas
 
 SourceForge folder: [Lunaris 3.15](https://sourceforge.net/projects/lunaris-larry/files/Lunaris%203.15/)
 
+[Google Drive mirror](https://drive.google.com/drive/folders/1ib7dVIj9XvJnS19f7yTmieOvXdnr84TS?usp=sharing) — the same ROM ZIP and four fastboot images.
+
 | File | Download | Purpose |
 |---|---|---|
 | `Lunaris-AOSP-larry-Unofficial-3.15-GMS-signed.zip` | [Download](https://sourceforge.net/projects/lunaris-larry/files/Lunaris%203.15/Lunaris-AOSP-larry-Unofficial-3.15-GMS-signed.zip/download) | ROM ZIP for local update or recovery sideload. |
