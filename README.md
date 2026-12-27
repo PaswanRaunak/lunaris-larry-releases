@@ -76,18 +76,6 @@ fastboot flash vbmeta vbmeta.img
 
 See the [upstream changelog](https://github.com/Lunaris-AOSP/changelogs) for the full December 25 update. Feature availability varies by device.
 
-## Device configuration
-
-- ViPER4AndroidFX with 32-bit and 64-bit drivers, plus Lunaris Dolby audio
-- Retained the volume fix that removes the `volume_listener` effect
-- 120 Hz peak refresh rate on fresh profiles, with the existing SurfaceFlinger and ADPF settings
-- GameBar, corrected device information in About phone and the original Play Store signature
-- Same release signing identity as 3.14
-
-## Known compatibility exception
-
-The kernel lacks `CONFIG_AS_IS_LLVM` and `CONFIG_NET_SCH_TBF`. As in 3.14, packaging proceeded after checking that these were the only VINTF errors reported.
-
 ## Source
 
 - Larry device tree, vendor, kernel and GameBar: [Larry-ROM-Archive](https://github.com/orgs/Larry-ROM-Archive/repositories)
